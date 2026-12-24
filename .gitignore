@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# File game goc va du lieu trich tu game (ban quyen cua nha phat hanh, tu trich tu APK cua ban)
+/apk_extract/
+/textassets/
+/offline/re/out/
+*.apk
+*.aab
+*.so
+*.dex
+global-metadata*.dat
+
+# San pham build + khoa ky
+/offline/out/
+*.keystore
+*.jks
+
+# Du lieu nguoi choi, anh debug
+/offline/server/state/
+/offline/tools/out/
+/omg3q-auto/debug/
+*.log
+
+# He dieu hanh / IDE
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
+.claude/
